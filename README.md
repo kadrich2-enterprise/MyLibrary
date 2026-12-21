@@ -7,7 +7,7 @@ A Swift package.
 Add MyLibrary to the `dependencies` in your `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/sierravince04-design/MyLibrary.git", from: "0.1.0")
+.package(url: "https://github.com/kadrich2-enterprise/MyLibrary.git", from: "0.1.0")
 ```
 
 Then add `"MyLibrary"` to the dependencies of the target that uses it.
